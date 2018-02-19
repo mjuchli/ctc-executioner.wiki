@@ -6,6 +6,11 @@ Those findings can then be used in order to dynamically update the decision maki
 
 The methods being used are based on a research project (master thesis) currently proceeding at TU Delft.
 
+# Motivation
+
+Financial institutions make decisions on whether to buy or sell assets based on various reasons, including: customer requests, fundamental analysis[1], technical analysis[2], top-down investing[3], bottom-up investing[4] and many more. The application of these high-level trading strategies oftentimes define the purpose of their business and how the institution positions itself in the various financial markets and, if existent, towards its customers. Regardless of the high-level trading strategy applied, the invariable outcome is the decision to buy or sell assets. 
+Hence, an execution strategy aims to execute (buy or sell) orders of the demanded asset to a favourable price.
+
 # Research objectives
 
 The main objective of this research is to develop a machine learning based model of limit-order executions in an
@@ -22,3 +27,14 @@ We then make an attempt to improve the execution strategy by incorporating found
 After all, we conclude our findings by answering:
 - Is it possible to consistently trade shares for a price more favourable than the bid-ask mid price?
 - Does pattern recognition of order book data allow to overcome the limitations of order execution proposed by statistical models and other machine learning approaches? 
+
+
+***
+
+[1] https://www.investopedia.com/terms/f/fundamentalanalysis.asp
+
+[2] https://www.investopedia.com/terms/t/technicalanalysis.asp
+
+[3] https://www.investopedia.com/terms/t/topdowninvesting.asp
+
+[4] https://www.investopedia.com/terms/b/bottomupinvesting.asp
