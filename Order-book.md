@@ -36,16 +36,51 @@ In our case, consider two of the most commonly used order types:
 
 ## Limit
 
-A specified _limit price_ and _side_ is defined which implies that if the ask price on the opposing side of the book becomes lower or equals (respectively bid price becomes higher or equals, in case of a sell order), the [match engine](https://github.com/backender/ctc-executioner/wiki/Match-Engine) of the exchange will match those two orders, provided that both parties were the first in line (FIFO). 
+Arguments:
+* _Price_ 
+* _Side_ 
+* _Quantity_
+
+Implies that if the ask price on the opposing side of the book becomes lower or equals (respectively bid price becomes higher or equals, in case of a sell order), the [match engine](https://github.com/backender/ctc-executioner/wiki/Match-Engine) of the exchange will match those two orders, provided that both parties were the first in line (FIFO). 
 As a result, a trade is being generated.
 The disadvantage of this order type is the uncertainty of whether the order gets executed in the first place. In case no trade from the opposing side appears, the order remains (possibly forever) unexecuted.
 
 ## Market
 
-Only the _side_ is specified.
+Arguments:
+* _Side_ 
+* _Quantity_
+
 Therefore, the market order allows the trader to express his desire to buy (respectively sell) for the best available price.
 Therefore the matching engine executes trades starting from the price of the opposing side that is closest to the spread, then traverses down the book. Hence, market orders tend to become expensive, especially for large orders.
 
 # Implementation
+
+The file [orderbook.py](https://github.com/backender/ctc-executioner/blob/master/orderbook.py) currently holds the prototype implementation of an order book.
+
+```
+Order
+    side :: buy | sell
+    type :: limit | market
+    amount :: float
+    price :: float
+
+OrderbookEntry
+    price :: float
+    amount :: float
+
+OrderbookState
+    lastTrade :: Order
+    buyers :: [OrderbookEntry]
+    sellers :: [OrderbookEntry]
+    timestamp :: Datetime
+
+Orderbook
+    states :: [OrderbookState]
+```
+
+The `Orderbook` holds a list of `OrderbookState` which should be ordered by their timestamps.
+The `OrderbookState` further contains the last `Trade` and a two lists of `OrderbookEntry`, representing the bids and asks of the particular state in time.
+The `OrderbookEntry` (e.g. bid or ask) is contains a price and amount of the asset the trader is willing to buy or sell.
 
 - [ ] [#1](https://github.com/backender/ctc-executioner/issues/1): A more stable and efficient implementation ([PyLimitBook](https://github.com/danielktaylor/PyLimitBook)) should be used.
