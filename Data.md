@@ -1,6 +1,12 @@
 In the crypto-currency domain, real-time price data is, for most exchanges, freely available. Historical data is oftentimes limited with respect to how far back into past the data is being provided. However, continuously recording real-time data results in a complete historical data set from the time when recording was started and provides the desired data set for this research.
 
+As the focus of this project lies in order execution, the data required is historical **limit order book states** consisting of `bids` and `asks` posted from traders in the past which where willing to buy or sell a certain quantity to a specific price.
+
 # Sources
+
+There are various ways in order to build a copy of a historical limit order book.
+However, the only way to rebuild a complete order book is by processing trade and order `events`.
+In case the analysis comes along with either less levels of historical book states, or not every historical state is required, then there are two approaches which require less data processing power. 
 
 ## Trades / Depth updates
 
