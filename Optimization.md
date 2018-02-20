@@ -30,7 +30,7 @@ Optimizes trade-off between impact cost and opportunity cost and therefore tryin
 
 Kearns et. al. [5] determine which limit order price results in the most advantageous **execution price**. 
 Furthermore, they introduce **risk** defined as the _standard deviation_ of those returns. 
-Lastly, they combine the two techniques and derive the _efficient pricing frontier_ (based on Markowitz efficient frontier [7]) which shows the trade-off between the risk and return. 
+Lastly, they combine the two techniques and derive the **efficient pricing frontier** (based on Markowitz efficient frontier [7]) which shows the trade-off between the risk and return. 
 
 An attempt was made to demonstrate the behaviour of limit orders on Bitcoin order book from the past as well as artificially generated order books: https://github.com/backender/ctc-executioner/blob/master/notebooks/order_execution_behaviour.ipynb
 
