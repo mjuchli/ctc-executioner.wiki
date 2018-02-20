@@ -17,11 +17,34 @@ Moreover, for every executed order (e.g. trade), the order book state changes an
 The same applies for new or amended limit orders.
 After all, the order book could simply be regarded as an ordered list of order book states.
 
+# Order Side
+
+Implies whether the trader wants to buy or sell a given asset.
+
+## Buy
+
+Produces a `bid`.
+
+## Sell
+
+Produces an `ask`.
+
 # Order Types
 
-If the limit price in a buy order is higher (respectively lower for a sell order), the matching engine of the exchange matches this order with an order of the opposing side (e.g. seller side in case of a buy order or buyer side in case of a sell order) and executes a trade for both parties. The disadvantage of this order type is the uncertainty of whether the order gets executed in the first place. In case no trade from the opposing side appears, the order remains (possibly forever) unexecuted.
+Nowadays exchanges provide various order types and therefore allow traders great flexibility to buy and sell assets bound to certain conditions.
+In our case, consider two of the most commonly used order types:
 
-In addition to the limit order, the market order allows the trader to express his desire to buy (respectively sell) for the best available price. Therefore the matching engine executes trades starting from the price of the opposing side that is closest to the spread, then traverses down the book. Hence, market orders tend to become expensive, especially for large orders.
+## Limit
+
+A specified _limit price_ and _side_ is defined which implies that if the ask price on the opposing side of the book becomes lower or equals (respectively bid price becomes higher or equals, in case of a sell order), the [match engine](https://github.com/backender/ctc-executioner/wiki/Match-Engine) of the exchange will match those two orders, provided that both parties were the first in line (FIFO). 
+As a result, a trade is being generated.
+The disadvantage of this order type is the uncertainty of whether the order gets executed in the first place. In case no trade from the opposing side appears, the order remains (possibly forever) unexecuted.
+
+## Market
+
+Only the _side_ is specified.
+Therefore, the market order allows the trader to express his desire to buy (respectively sell) for the best available price.
+Therefore the matching engine executes trades starting from the price of the opposing side that is closest to the spread, then traverses down the book. Hence, market orders tend to become expensive, especially for large orders.
 
 # Implementation
 
