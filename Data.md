@@ -35,4 +35,13 @@ id, priceBid, priceAsk, volumeBid, volumeAsk, volume, bids, asks, timestamp
 
 ## Order book events
 
-A more detailed 
+In order to rebuild a complete order book, exchanges mostly allow to subscribe to web sockets which deliver every market update for a given ticker (trading pair). 
+This includes order information:
+- New order
+- Update order
+- Cancel order
+
+as well as trade information:
+- Executed trades
+
+Provided that an initial order book snapshot was fetched, this method allows to maintain a copy of the entire order book of an exchange.
