@@ -23,11 +23,11 @@ Implies whether the trader wants to buy or sell a given asset.
 
 ## Buy
 
-Produces a `bid`.
+Produces a _bid_.
 
 ## Sell
 
-Produces an `ask`.
+Produces an _ask_.
 
 # Order Types
 
@@ -83,4 +83,16 @@ The `Orderbook` holds a list of `OrderbookState` which should be ordered by thei
 The `OrderbookState` further contains the last `Trade` and a two lists of `OrderbookEntry`, representing the bids and asks of the particular state in time.
 The `OrderbookEntry` (e.g. bid or ask) is contains a price and amount of the asset the trader is willing to buy or sell.
 
+**Issue:**
+
 - [ ] [#1](https://github.com/backender/ctc-executioner/issues/1): A more stable and efficient implementation ([PyLimitBook](https://github.com/danielktaylor/PyLimitBook)) should be used.
+
+# Import data
+
+Currently there are two methods implemented in order to generate an order book from historical data given a `.tsv` file:
+* [Trades](https://github.com/backender/ctc-executioner/wiki/Data#trades--depth-updates): `loadFromFile(fileName)`
+* [States](https://github.com/backender/ctc-executioner/wiki/Data#order-book-states): `loadFromBitfinexFile(fileName)`
+
+**Issue:**
+
+- [ ] [#2](https://github.com/backender/ctc-executioner/issues/2): Third method in order to generate an order book from [book event data](https://github.com/backender/ctc-executioner/wiki/Data#order-book-events).
