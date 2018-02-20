@@ -25,5 +25,4 @@ In addition to the limit order, the market order allows the trader to express hi
 
 # Implementation
 
-
 - [ ] [#1](https://github.com/backender/ctc-executioner/issues/1): A more stable and efficient implementation ([PyLimitBook](https://github.com/danielktaylor/PyLimitBook)) should be used.
