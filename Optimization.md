@@ -26,9 +26,17 @@ Arises when the price moves against our favour while splitting a big order into 
 
 Optimizes trade-off between impact cost and opportunity cost and therefore trying to find best execution. 
 
-## Backtesting
+# Behaviour
 
-Process of executing a given strategy on historical data to determine what its performance would have been had it been used on a certain time t in past.
+Kearns et. al. [5] determine which limit order price results in the most advantageous **execution price**. 
+Furthermore, they introduce **risk** defined as the _standard deviation_ of those returns. 
+Lastly, they combine the two techniques and derive the _efficient pricing frontier_ (based on Markowitz efficient frontier [7]) which shows the trade-off between the risk and return. 
+
+An attempt was made to demonstrate the behaviour of limit orders on Bitcoin order book from the past as well as artificially generated order books: https://github.com/backender/ctc-executioner/blob/master/notebooks/order_execution_behaviour.ipynb
+
+# Evaluation
+
+**Backtesting** is the process of executing a given strategy on historical data to determine what its performance would have been had it been used on a certain time t in past.
 Price-only would not incorporate volume and limit orders (liquidity) available.
 Limit orders allow for an educated guess whereby it is assumed that trades are filled by those and therefore ignores the time priority of all other limit orders at the same price level.
 Another uncertainty during the backtest is whether the opposing entry which was chosen during the matching process would have actually remained in the book, as it would have been possible for the other trader to cancel his order shortly before the arrival of the to be placed order.
@@ -36,6 +44,9 @@ Another uncertainty during the backtest is whether the opposing entry which was 
 ***
 
 [5] Electronic Trading in Order-Driven Markets: Efficient Execution: https://www.cis.upenn.edu/~mkearns/papers/optexec.pdf
+
 [6] Reinforcement Learning for Optimized Trade Execution: https://www.cis.upenn.edu/~mkearns/papers/rlexec.pdf
+
 [7] Markowitz efficient frontier
+
 [8] Optimal Trade Execution: An Evolutionary Approach: http://ieeexplore.ieee.org/document/1554806/
