@@ -5,7 +5,7 @@ Figure 1: https://www.bitfinex.com/t/BTC:USD
 The order book consists of _limit orders_ placed on either _bid_ (representing potential buyers) or _ask_ (representing potential sellers) side of the book.
 The two sides are separated by the _spread_. 
 For example, Figure 1 illustrates the state of the order book “BTC/USD” at some time _t_. 
-The current best bid-price, on the buyer side (left), is $14,910.00 and the best ask-price, on the seller side (right), is 14,930.00.
+The current best bid-price, on the buyer side (left), is $14,910.00 and the best ask-price, on the seller side (right), is $14,930.00.
 Therefore, the spread is currently $20.00 wide. 
 > Note that the exchanges, in this case Bitfinex, define a minimal spread per asset as well as a minimum quantity to be traded). 
 
