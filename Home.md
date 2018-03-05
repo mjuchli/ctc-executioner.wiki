@@ -27,13 +27,3 @@ Lastly, we make an attempt to improve the execution strategy by incorporating th
 Therefore the aim is to answer:
 - Does pattern recognition of order book data allow to overcome the limitations of order execution proposed by statistical models and other machine learning approaches? 
 
-
-***
-
-[1] https://www.investopedia.com/terms/f/fundamentalanalysis.asp
-
-[2] https://www.investopedia.com/terms/t/technicalanalysis.asp
-
-[3] https://www.investopedia.com/terms/t/topdowninvesting.asp
-
-[4] https://www.investopedia.com/terms/b/bottomupinvesting.asp
