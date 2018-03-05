@@ -1,15 +1,12 @@
 # About
 
-CTC-Executioner is a tool that provides an on-demand execution strategy for limit orders on crypto currency markets using Reinforcement Learning techniques. 
-The underlying framework provides functionalities which allow to analyse order book data and derive features thereof.
-Those findings can then be used in order to dynamically update the decision making process of the execution strategy.
+CTC-Executioner is a tool that provides an on-demand execution strategy for limit orders on crypto currency markets using Reinforcement Learning techniques. The underlying framework provides order book and match engine functionalities which allow to analyse order book data and derive features thereof. Those findings can then be used in order to dynamically update the decision making process of the execution strategy. Therefore, backtesting functionality is provided which allows to determine the performance of a model for a given historical data set. The project further conducts several experiments which analyse the behaviour of order matching in a controlled environment by utilising historical order book data with the aim to identify the limitations to overcome; as well as to provide insight of how to possibly exploit market situations for a more favourable execution to follow.
 
 The methods being used are based on a research project (master thesis) currently proceeding at TU Delft.
 
 # Motivation
 
-Financial institutions make decisions on whether to buy or sell assets based on various reasons, including: customer requests, fundamental analysis[1], technical analysis[2], top-down investing[3], bottom-up investing[4] and many more. The application of these high-level trading strategies oftentimes define the purpose of their business and how the institution positions itself in the various financial markets and, if existent, towards its customers. Regardless of the high-level trading strategy applied, the invariable outcome is the decision to buy or sell assets. 
-Hence, an execution strategy aims to execute (buy or sell) orders of the demanded asset to a favourable price.
+Financial institutions make decisions on whether to buy or sell assets based on various reasons, including: customer requests, [fundamental analysis](https://www.investopedia.com/terms/f/fundamentalanalysis.asp), [technical analysis](https://www.investopedia.com/terms/t/technicalanalysis.asp), [top-down investing](https://www.investopedia.com/terms/t/topdowninvesting.asp), [bottom-up investing](https://www.investopedia.com/terms/b/bottomupinvesting.asp) and many more. The high-level trading strategies oftentimes define the purpose of their business and how the institution positions itself in the various financial markets and, if existent, towards its customers. Regardless of the high-level trading strategy that is being applied, the invariable outcome is the decision to buy or sell assets. Hence, an execution strategy aims to execute (buy or sell) orders of the demanded asset to a favourable price.
 
 # Research objectives
 
