@@ -5,5 +5,12 @@
 * [Understanding order book events](https://github.com/backender/ctc-executioner/blob/master/notebooks/understanding_events.ipynb)
 
 # Reinforcement Learning
+
 * [Relationship of profit and reward](https://github.com/backender/ctc-executioner/blob/master/notebooks/analysis_profit_vs_reward.ipynb)
 * [Price for orders without market variables](https://github.com/backender/ctc-executioner/blob/master/notebooks/analysis_average_price.ipynb)
+
+# Meetings
+
+* [16.11.17](https://github.com/backender/ctc-executioner/issues/15)
+* [15.01.18](https://github.com/backender/ctc-executioner/issues/14)
+* [14.03.18](https://github.com/backender/ctc-executioner/issues/9)
