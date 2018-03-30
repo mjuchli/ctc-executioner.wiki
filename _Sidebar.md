@@ -3,7 +3,7 @@
 * [Order execution behaviour](https://github.com/backender/ctc-executioner/blob/master/notebooks/order_execution_behaviour.ipynb)
 * [Order execution behaviour (extension on artificial data)](https://github.com/backender/ctc-executioner/blob/master/notebooks/order_execution_behaviour_artificial.ipynb)
 * [Understanding order book events](https://github.com/backender/ctc-executioner/blob/master/notebooks/understanding_events.ipynb)
-* [Features](https://github.com/backender/ctc-executioner/blob/master/notebooks/orderbook_features.ipynb)
+* [Features from order book](https://github.com/backender/ctc-executioner/blob/master/notebooks/orderbook_features.ipynb)
 
 # Reinforcement Learning
 
