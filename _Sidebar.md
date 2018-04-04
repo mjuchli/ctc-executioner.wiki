@@ -10,6 +10,11 @@
 * [Relationship of profit and reward](https://github.com/backender/ctc-executioner/blob/master/notebooks/analysis_profit_vs_reward.ipynb)
 * [Price for orders without market variables](https://github.com/backender/ctc-executioner/blob/master/notebooks/analysis_average_price.ipynb)
 
+# Documents
+
+* [Poster](https://github.com/backender/ctc-executioner/blob/master/docs/Poster.pdf)
+* [Mid-term Presentation](https://github.com/backender/ctc-executioner/blob/master/docs/presentation-midterm.pdf)
+
 # Meetings
 
 * [16.11.17](https://github.com/backender/ctc-executioner/issues/15)
