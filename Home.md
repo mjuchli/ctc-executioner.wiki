@@ -21,7 +21,7 @@ Questions to be answered include:
 Another focus of this research is the aim to derive patterns from order book data.
 Particularly, order book events are observed and an attempt is made to detect behavioural patterns of traders participating in the market.
 Hence the objective is:
-- Can patterns be detected within the vast amount of bid- and ask orders in crypto currency markets?
+- How can data, which is derived from a limit order book, be used as features in a reinforcement learning environment in order to contribute to the optimization of order execution?
 
 Lastly, we make an attempt to improve the execution strategy by incorporating the found patterns. 
 Therefore the aim is to answer:
