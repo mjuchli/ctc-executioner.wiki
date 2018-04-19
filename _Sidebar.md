@@ -8,8 +8,8 @@
 # Reinforcement Learning
 
 * [Relationship of profit and reward](https://github.com/backender/ctc-executioner/blob/master/notebooks/analysis_profit_vs_reward.ipynb)
-* [Price for orders without market variables](https://github.com/backender/ctc-executioner/blob/master/notebooks/analysis_average_price.ipynb)
-
+* [Q-Learning without market variables](https://github.com/backender/ctc-executioner/blob/master/notebooks/analysis_average_price.ipynb)
+* [Deep Q-Learning analysis](https://github.com/backender/ctc-executioner/blob/master/notebooks/analysis_dqn_order_placement.ipynb)
 # Documents
 
 * [Poster](https://github.com/backender/ctc-executioner/blob/master/docs/Poster.pdf)
