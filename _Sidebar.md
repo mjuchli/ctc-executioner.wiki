@@ -15,6 +15,8 @@
 * [Poster](https://github.com/backender/ctc-executioner/blob/master/docs/Poster.pdf)
 * [Mid-term presentation](https://github.com/backender/ctc-executioner/blob/master/docs/presentation-midterm.pdf)
 * [Final report](https://github.com/backender/ctc-executioner/blob/master/docs/report.pdf)
+* [Final presentation](https://github.com/backender/ctc-executioner/blob/master/docs/final-presentation.pdf)
+* [Final presentation (notes)](https://github.com/backender/ctc-executioner/blob/master/docs/final-presentation_notes.pdf)
 
 # Meetings
 
